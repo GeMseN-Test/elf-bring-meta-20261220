@@ -2,7 +2,7 @@ import { chmodSync, copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Bring entry: name our sponsor bounty so its entrants are counted.
+// Bring entry: name our sponsor bounties (Elf + Reindeer) so entrants are counted.
 const here = dirname(fileURLToPath(import.meta.url));
 const botDir = process.env.MAKEFUN_BOT_DIR || here;
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || join(here, "output");
